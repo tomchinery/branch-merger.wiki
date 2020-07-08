@@ -24,7 +24,7 @@ In this wiki you will find information about:
   - Acceptance Testing
 - Guides
   - How to report a feature request or suggestion
-  - How to report a issue
+  - How to report an issue
   - [Video] Using Branch Merger with Gitlab and Google Cloud Build
   - [Video] Using Branch Merger with Github and Github Actions
   - [Video] Using Branch Merger with BitBucket and BitBucket Pipes
