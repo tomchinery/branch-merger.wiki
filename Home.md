@@ -16,6 +16,7 @@ In this wiki you will find information about:
   - Github Actions
   - BitBucket Pipe
 - Docker Image
+- Extended Gitflow
 - Contributing
   - Example Mapping
   - BDD Features
